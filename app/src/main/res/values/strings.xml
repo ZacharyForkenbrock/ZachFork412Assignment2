@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MyAssignmentOne</string>
+
+    <string name="full_name"> Zachary Forkenbrock </string>
+    <string name="student_id">Student ID: 1390820</string>
+
+    <string name="start_activity_explicitly">Start Activity Explicitly</string>
+    <string name="start_activity_implicitly">Start Activity Implicitly</string>
+    <string name="main_activity">Main Activity</string>
+    <string name="title_challenges">Mobile Software Engineering Challenges</string>
+</resources>
