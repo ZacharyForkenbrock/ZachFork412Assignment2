@@ -8,4 +8,6 @@
     <string name="start_activity_implicitly">Start Activity Implicitly</string>
     <string name="main_activity">Main Activity</string>
     <string name="title_challenges">Mobile Software Engineering Challenges</string>
+    <string name="Picture">Take Picture</string>
+    <string name="Back"> Back</string>
 </resources>

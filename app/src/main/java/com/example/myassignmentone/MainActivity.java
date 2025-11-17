@@ -24,6 +24,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnExplicit = findViewById(R.id.btnExplicit);
         Button btnImplicit = findViewById(R.id.btnImplicit);
+        Button Image = findViewById(R.id.btn_image);
 
         // Explicit button call
         btnExplicit.setOnClickListener(v -> {
@@ -36,6 +37,11 @@ public class MainActivity extends AppCompatActivity {
             Intent implicit = new Intent(ACTION_VIEW_CHALLENGES).setClassName(/* TODO: provide the application ID. For example: */ getPackageName(), "com.example.myassignmentone.SecondActivity");
             implicit.addCategory(Intent.CATEGORY_DEFAULT);
             startActivity(implicit);
+        });
+
+        Image.setOnClickListener(v -> {
+            Intent explicit = new Intent(MainActivity.this, ActivityImage.class);
+            startActivity(explicit);
         });
     }
 }
