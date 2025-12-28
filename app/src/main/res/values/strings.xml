@@ -8,4 +8,11 @@
     <string name="start_activity_implicitly">Start Activity Implicitly</string>
     <string name="main_activity">Main Activity</string>
     <string name="title_challenges">Mobile Software Engineering Challenges</string>
+    <string name="Picture">Take Picture</string>
+    <string name="Back"> Back</string>
+
+    <string name="challenge1">Uploading projects to GitHub</string>
+    <string name="challenge2">Coding on Android Studio</string>
+    <string name="challenge3">Waiting for app to run</string>
+
 </resources>
